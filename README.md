@@ -31,6 +31,7 @@ This project contains 2 parts:
 
 The main body of the plane will be constructed of foam that I will buy at Dollar Tree, and I will assemble it according to [this guide](https://canva.link/13dvw4ls8qo39oa) I downloaded.
 Since it has 2 motors, I can have one side speed up to bank the other way, or have both speed up/slow down to adjust pitch.
+<br>
 <img width="503" height="598" alt="image" src="https://github.com/user-attachments/assets/d9bee09d-b097-423a-89ce-801c9c2e622f" />
 
 
