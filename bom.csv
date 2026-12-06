@@ -2,7 +2,7 @@ Qty,Designators,Component Name,Description,Manufacturer Part Number,LCSC Part Nu
 1,U1,XIAO ESP32-C3,Microcontroller wireless link,113991054,N/A,Seeed Studio,Module,5.99,5.99,Seeed Studio,https://seeedstudio.com
 1,GPS1,NEO-6M GPS,Satellite navigation tracking,GY-NEO6MV2,N/A,u-blox,GPS Module,7.41,7.41,Elecbee,https://elecbee.com
 1,IMU1,MPU9250 IMU,Motion tracking gyro and accelerometer,GY-9250,N/A,TDK InvenSense,IMU Module,17.99,17.99,MakerFocus,https://makerfocus.com
-1,"M1,M2",8520 Coreless Motor Set (4-Pack w/ Props),Coreless propulsion drive (2x CW, 2x CCW + 65mm props),USAQ-8520-65MM,N/A,SpeedyFPV,8.5x20mm Motor,4.49,4.49,SpeedyFPV,https://speedyfpv.com/products/usaq-8520-coreless-brushed-motor-set-53-000rpm-with-2cw-2ccw-65mm-propellers
+1,"M1,M2",8520 Coreless Motor Set (4-Pack w/ Props),"Coreless propulsion drive (2x CW, 2x CCW + 65mm props)",USAQ-8520-65MM,N/A,SpeedyFPV,8.5x20mm Motor,4.49,4.49,SpeedyFPV,https://speedyfpv.com
 1,FRAME,Foam Board,Lightweight airframe structure,Readi-Board 20x30,N/A,Adams,Sheet,1.25,1.25,Dollar Tree,https://dollartree.com
 2,"Q1,Q2",IRLB8721PBF-JSM,Motor switching gate MOSFET,IRLB8721PBF -JSM,C52948633,JSMSEMI,TO-220,0.53,1.06,LCSC,https://lcsc.com
 2,"D1,D2",1N4001 Diode,Circuit flyback protection,1N4001,C2456,MDD,DO-41,0.02,0.04,LCSC,https://lcsc.com
