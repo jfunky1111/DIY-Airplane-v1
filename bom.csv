@@ -1,13 +1,13 @@
 Qty,Designators,Component Name,Description,Manufacturer Part Number,LCSC Part Number,Manufacturer,Package,Unit Price USD,Extended Price USD,Supplier,Purchase Link
-1,U1,XIAO ESP32-C3,Microcontroller wireless link,113991054,N/A,Seeed Studio,Module,5.99,5.99,Seeed Studio,https://seeedstudio.com
-1,GPS1,NEO-6M GPS,Satellite navigation tracking,GY-NEO6MV2,N/A,u-blox,GPS Module,7.41,7.41,Elecbee,https://elecbee.com
-1,IMU1,MPU9250 IMU,Motion tracking gyro and accelerometer,GY-9250,N/A,TDK InvenSense,IMU Module,17.99,17.99,MakerFocus,https://makerfocus.com
-1,"M1,M2",8520 Coreless Motor Set (4-Pack w/ Props),"Coreless propulsion drive (2x CW, 2x CCW + 65mm props)",USAQ-8520-65MM,N/A,SpeedyFPV,8.5x20mm Motor,4.49,4.49,SpeedyFPV,https://speedyfpv.com
-1,FRAME,Foam Board,Lightweight airframe structure,Readi-Board 20x30,N/A,Adams,Sheet,1.25,1.25,Dollar Tree,https://dollartree.com
+1,U1,XIAO ESP32-C3,Microcontroller wireless link,113991054,N/A,Seeed Studio,Module,5.99,5.99,Seeed Studio,https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/
+1,GPS1,NEO-6M GPS,Satellite navigation tracking,GY-NEO6MV2,N/A,u-blox,GPS Module,7.41,7.41,Elecbee,https://www.elecbee.com/en-17927-gy-neo6mv2-flight-control-gps-module?srsltid=AfmBOooM6GhYmzwgIlr7eH0EJ5VHsvWKl-T7Ou5MEqYIYdufJmPfbMvL
+1,IMU1,MPU9250 IMU,Motion tracking gyro and accelerometer,GY-9250,N/A,TDK InvenSense,IMU Module,17.99,17.99,MakerFocus,https://www.amazon.com/MakerFocus-MPU-9250-Accelerometer-Gyroscope-Magnetometer/dp/B01I1J0Z7Y
+1,"M1,M2",8520 Coreless Motor Set (4-Pack w/ Props),"Coreless propulsion drive (2x CW, 2x CCW + 65mm props)",USAQ-8520-65MM,N/A,SpeedyFPV,8.5x20mm Motor,4.49,4.49,SpeedyFPV,https://www.speedyfpv.com/products/8520-coreless-motors-4-pack-with-65mm-props
+1,FRAME,Foam Board,Lightweight airframe structure,Readi-Board 20x30,N/A,Adams,Sheet,1.25,1.25,Dollar Tree,https://www.dollartree.com/readi-board-white-foam-boards/809955
 1,PCB1,Custom PCB (JLCPCB Order),Physical copper paths between components,Custom PCB,N/A,JLCPCB,PCB,4.00,4.00,JLCPCB,https://jlcpcb.com
-2,"Q1,Q2",IRLB8721PBF-JSM,Motor switching gate MOSFET (part of $3.07 LCSC order),IRLB8721PBF -JSM,C52948633,JSMSEMI,TO-220,0.00,0.00,LCSC,https://lcsc.com
-2,"D1,D2",1N4001 Diode,Circuit flyback protection (part of $3.07 LCSC order),1N4001,C2456,MDD,DO-41,0.00,0.00,LCSC,https://lcsc.com
-2,"R1,R2",10kΩ Resistor,Gate pull down (part of $3.07 LCSC order),MFR0W4F1002A50,C57436,UNI-ROYAL,Through Hole,0.00,0.00,LCSC,https://lcsc.com
-2,"R3,R4",100kΩ Resistor,Telemetry voltage divider (part of $3.07 LCSC order),MFR-25FRF52-100K,C1740093,YAGEO,Through Hole,0.00,0.00,LCSC,https://lcsc.com
+2,"Q1,Q2",IRLB8721PBF-JSM,Motor switching gate MOSFET (part of $3.07 LCSC order),IRLB8721PBF-JSM,C52948633,JSMSEMI,TO-220,0.00,0.00,LCSC,https://www.lcsc.com/product-detail/MOSFETs_JSMSEMI-IRLB8721PBF-JSM_C52948633.html
+2,"D1,D2",1N4001 Diode,Circuit flyback protection (part of $3.07 LCSC order),1N4001,C2456,MDD,DO-41,0.00,0.00,LCSC,https://www.lcsc.com/product-detail/Diodes-General-Purpose_MDD-1N4001_C2456.html
+2,"R1,R2",10kΩ Resistor,Gate pull down (part of $3.07 LCSC order),MFR0W4F1002A50,C57436,UNI-ROYAL,Through Hole,0.00,0.00,LCSC,https://www.lcsc.com/product-detail/Through-Hole-Resistors_UNI-ROYAL-MFR0W4F1002A50_C57436.html
+2,"R3,R4",100kΩ Resistor,Telemetry voltage divider (part of $3.07 LCSC order),MFR-25FRF52-100K,C1740093,YAGEO,Through Hole,0.00,0.00,LCSC,https://www.lcsc.com/product-detail/Through-Hole-Resistors_YAGEO-MFR-25FRF52-100K_C1740093.html
 1,LCSC-LOT,LCSC Component Bundle (MOQ Total),"Combined LCSC subtotal for Q1, Q2, D1, D2, R1, R2, R3, R4",LCSC-ORDER,N/A,LCSC,Lot,3.07,3.07,LCSC,https://www.lcsc.com/
 1,SHIP-TAX,Tax & Shipping,Combined tax and shipping for the whole order,N/A,N/A,Various,Fee,24.36,24.36,Various,N/A
