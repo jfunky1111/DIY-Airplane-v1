@@ -30,7 +30,19 @@ This project contains 2 parts:
 
 
 
+## Note on PCB
+
+The PCB file contains both the controller and the receiver PCB. They are connected by 2 little tabs that can be cut apart to use separately.
+
+
+<img width="1288" height="789" alt="image" src="https://github.com/user-attachments/assets/8b7f7fb5-2e7a-4ee3-9d0d-ba3a8006339d" />
+
+
+
+
+
 ## Assembly
+
 
 The main body of the plane will be constructed of foam that I will buy at Dollar Tree, and I will assemble it according to [this guide](https://canva.link/13dvw4ls8qo39oa) I downloaded.
 Since it has 2 motors, I can have one side speed up to bank the other way, or have both speed up/slow down to adjust pitch.
