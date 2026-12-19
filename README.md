@@ -37,6 +37,9 @@ The PCB is a custom-designed flight controller board manufactured by JLCPCB.
 
 It uses a Seeed Studio XIAO ESP32-C3 as the main microcontroller, with two MOSFETs for controlling the brushed motors.
 
+#### When designing it, I did not use footprints from online. I looked up the dimensions between the pins for the ESP32 and placed them on the PCB accordingly.
+
+
 The board also includes:
 
 - Two 10kΩ gate pull-down resistors
