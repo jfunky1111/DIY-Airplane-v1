@@ -2,6 +2,7 @@
 #include <WiFi.h>
 #include <esp_now.h>
 #include <ESP32PWM.h>
+#include <ESP32Servo.h>
 
 struct __attribute__((packed)) IncomingControlDataStructure {
   uint8_t throttle_axis_value;
