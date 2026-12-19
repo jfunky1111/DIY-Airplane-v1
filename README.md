@@ -1,6 +1,7 @@
 # DIY-Airplane-v1
 
-<img width="1237" height="773" alt="image" src="https://github.com/user-attachments/assets/91c8eec5-10ee-41dd-9e1d-dc36875565b7" />
+<img width="973" height="400" alt="Screenshot 2026-12-19 114957" src="https://github.com/user-attachments/assets/ad5f5d94-7474-44d3-9600-7b57e3181b78" />
+
 
 I have made many attempts to create some type of flying thing before, and they always failed because of a low budget. This is my first try that actually holds some promise. I will be creating a flight controller from scratch using JLCPCB and LCSC.
 
@@ -46,7 +47,8 @@ The board also includes:
 - Two 100kΩ resistors for battery voltage monitoring
 - Two 1N4001 flyback protection diodes
 
-<img width="1288" height="789" alt="image" src="https://github.com/user-attachments/assets/8b7f7fb5-2e7a-4ee3-9d0d-ba3a8006339d" />
+<img width="1334" height="822" alt="Screenshot 2026-12-19 115009" src="https://github.com/user-attachments/assets/c9e62e03-f9e0-4a71-a8c6-4b41db6f883b" />
+
 
 ## Assembly
 
@@ -61,7 +63,8 @@ Since the airplane has two motors, I can control their speeds independently.
 
 <br>
 
-<img width="503" height="598" alt="image" src="https://github.com/user-attachments/assets/d9bee09d-b097-423a-89ce-801c9c2e622f" />
+<img width="945" height="439" alt="image" src="https://github.com/user-attachments/assets/1023c933-7b3a-47f3-bb8d-b9f07acc5f4e" />
+
 
 ## Specs
 
